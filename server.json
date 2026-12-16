@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.stemlufs/stemlufs-mcp",
+  "title": "StemLUFS Audio Mastering & Loudness MCP",
+  "description": "Free, zero-API-key MCP server for LUFS/ACX loudness targets, binary WAV header inspection, and Suno/Udio mastering checklists.",
+  "version": "1.0.0",
+  "websiteUrl": "https://stemlufs.com",
+  "repository": {
+    "url": "https://github.com/northbeam-dev/stemlufs-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "stemlufs-mcp",
+      "version": "1.0.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "name": "stemlufs-mcp",
+  "version": "1.0.0",
+  "mcpName": "com.stemlufs/stemlufs-mcp",
+  "description": "Free, zero-API-key, read-only MCP server for audio loudness compliance (Spotify/Apple Music/YouTube/TikTok/ACX), binary WAV header inspection, and Suno/Udio AI track mastering checklists.",
+  "type": "module",
+  "main": "./src/index.js",
+  "bin": {
+    "stemlufs-mcp": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "audio",
+    "lufs",
+    "mastering",
+    "loudness",
+    "wav",
+    "acx",
+    "audiobook",
+    "suno",
+    "udio",
+    "stemlufs"
+  ],
+  "homepage": "https://stemlufs.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/northbeam-dev/stemlufs-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/northbeam-dev/stemlufs-mcp/issues"
+  },
+  "author": "StemLUFS (https://stemlufs.com)",
+  "license": "MIT",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js",
+    "test:e2e": "node scripts/e2e-stdio.js"
+  }
+}
