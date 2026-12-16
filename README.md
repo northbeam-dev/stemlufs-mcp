@@ -4,6 +4,8 @@
 [![Node.js >= 18](https://img.shields.io/badge/Node.js-%3E%3D18-339933.svg)](https://nodejs.org/)
 [![MCP](https://img.shields.io/badge/MCP-stdio-black.svg)](https://modelcontextprotocol.io/)
 
+[![stemlufs-mcp MCP server](https://glama.ai/mcp/servers/northbeam-dev/stemlufs-mcp/badges/card.svg)](https://glama.ai/mcp/servers/northbeam-dev/stemlufs-mcp)
+
 A lightweight, **free, zero-API-key, zero-dependency, read-only** [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for music producers, Suno/Udio AI creators, and podcast/audiobook editors.
 
 Built and maintained by [StemLUFS](https://stemlufs.com).
@@ -114,6 +116,10 @@ npm run test:e2e
 - Suno & AI Track Mastering: [https://stemlufs.com/suno-mastering](https://stemlufs.com/suno-mastering)
 - ACX Audiobook Mastering Checker: [https://stemlufs.com/acx-audiobook-mastering](https://stemlufs.com/acx-audiobook-mastering)
 - Online Audio Loudness Normalizer: [https://stemlufs.com/audio-normalizer-online](https://stemlufs.com/audio-normalizer-online)
+
+## Glama Directory Listing
+
+Browse tools, inspect the Glama quality score, or test this server online with [MCP Inspector](https://glama.ai/mcp/inspector) on the [stemlufs-mcp Glama server page](https://glama.ai/mcp/servers/northbeam-dev/stemlufs-mcp).
 
 ## License
 
